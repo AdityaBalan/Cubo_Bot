@@ -95,7 +95,7 @@ The Arduino sketch is in firmware/CuboBot_Firmware/. The code is divided into di
 6. Open Serial Monitor at 115200 baud.
 7. Keep Cubo stationary in its natural resting orientation during startup calibration.
 
-See firmware/CuboBot_Firmware/README.md and firmware/CuboBot_Firmware/BATTERY_MONITOR_TESTING.md for further details.
+See the [firmware guide](firmware/CuboBot_Firmware/README.md), [battery-monitor test notes](firmware/CuboBot_Firmware/BATTERY_MONITOR_TESTING.md), [hardware overview](docs/hardware-overview.md), [firmware architecture](docs/firmware-architecture.md), and [display-frame guide](docs/display-frames.md) for engineering details.
 
 ## Validation notes
 
@@ -107,12 +107,17 @@ See firmware/CuboBot_Firmware/README.md and firmware/CuboBot_Firmware/BATTERY_MO
 
 ## Repository structure
 
-- firmware/ — Arduino firmware and earlier setup snapshots
-- hardware/ — hardware design and wiring resources
-- docs/ — project documentation
-- tests/ — test resources
-- media/ — project photographs and media
+- `firmware/CuboBot_Firmware/` — Arduino application source and firmware notes
+- `docs/` — hardware, firmware architecture and display-frame documentation
+- `LICENSE` — project license
+
+Only directories containing committed files are represented in Git. Final enclosure CAD / printable files and project photographs will be added when supplied; no empty placeholder directories are maintained.
 
 ## License
 
 MIT License. See LICENSE.
+
+
+## Mechanical design and 3D printing
+
+The enclosure is a PLA Pro+ 3D-printed assembly. Final STL/3MF print files and editable CAD source will be added after the final files are supplied and reviewed. Until then, this repository does not include placeholder or unverified mechanical files.
